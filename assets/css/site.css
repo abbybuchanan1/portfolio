@@ -180,3 +180,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .article-body .memo-table tbody th{border-bottom:0}
 .card-link{border-color:#cfc7bd}.card-link::after{content:"Read \2192";display:block;margin-top:16px;font-size:14px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(22,22,22,.3);text-underline-offset:4px}.card-link:hover::after,.card-link:focus-visible::after{text-decoration-color:var(--ink)}
 .card-accent{background:var(--green-soft);border-color:transparent}
+
+.resume-list{margin:0;padding-left:1.15em}.resume-list li{margin-bottom:10px;line-height:1.55}.resume-list li:last-child{margin-bottom:0}.card h3 a{text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}.card h3 a:hover{border-bottom-color:currentColor}
