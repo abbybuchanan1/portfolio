@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Human Ecosystem of Implementation · Abby Buchanan</title><meta name="description" content="A self-initiated UX research case study: who carries an ecological site design from site data to year three, and where it stalls."><link rel="canonical" href="https://www.abbybuchanan.com/work/human-ecosystem.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Abby Buchanan">
+<meta property="og:title" content="The Human Ecosystem of Implementation">
+<meta property="og:description" content="Who carries an ecological design from site data to year three">
+<meta property="og:url" content="https://www.abbybuchanan.com/work/human-ecosystem.html">
+<meta property="og:image" content="https://www.abbybuchanan.com/assets/images/og/human-ecosystem.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Case study title card: The Human Ecosystem of Implementation">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/css/site.css"><style>
+.eco-table{--moss:#3F5F33;--brick:#A3472A;font-size:16px;line-height:1.5}
+.eco-table th{color:var(--muted)}
+.eco-table th.good{color:var(--moss)}.eco-table th.risk{color:var(--brick)}
+.eco-table col.c-role{width:21%}.eco-table col.c-good{width:31%}.eco-table col.c-when{width:18%}.eco-table col.c-risk{width:30%}
+.eco-table th[scope=row]{font-family:Outfit,sans-serif;font-size:17px;font-weight:500;letter-spacing:-.005em;text-transform:none;color:var(--ink);hyphens:none;word-break:normal;overflow-wrap:normal}
+.eco-table td.when{color:var(--muted);font-size:15px}
+.eco-table td.risk{background:rgba(163,71,42,.055);box-shadow:inset 3px 0 0 var(--brick);color:#5e2a19}
+.eco-table .src{display:block;margin-top:6px;font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:500}
+.eco-table td.risk .src{color:var(--brick)}
+.eco-table tr.species th,.eco-table tr.species td{background:#e9ede4;color:var(--moss)}
+.eco-table tr.species th[scope=row]{color:var(--moss)}
+.eco-table tr.species td.species-note{font-style:italic}
+.eco-table tbody tr:last-child th{border-bottom:0}
+@media(max-width:720px){
+.table-wrap:has(.eco-table){overflow:visible;border:0;background:none;margin-right:0;border-radius:0}
+.eco-table{min-width:0}.eco-table colgroup,.eco-table thead{display:none}
+.eco-table,.eco-table tbody,.eco-table tr,.eco-table th,.eco-table td{display:block;width:auto}
+.eco-table tr{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface);margin-bottom:12px;overflow:hidden}
+.eco-table th[scope=row]{padding:16px 16px 4px;border:0;font-size:18px}
+.eco-table td{border:0;padding:8px 16px}
+.eco-table td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:2px}
+.eco-table td[data-label="Their good day"]::before{color:var(--moss)}
+.eco-table td.risk{box-shadow:inset 0 3px 0 var(--brick);padding:12px 16px 14px;margin-top:6px}
+.eco-table td.risk::before{color:var(--brick)!important}
+.eco-table tr.species td{padding:4px 16px 16px}
+}
+.hyp-table{font-size:17px;line-height:1.55}.hyp-table th[scope=row]{width:30%;font-family:Outfit,sans-serif;font-size:17px;font-weight:500;text-transform:none;letter-spacing:0;color:var(--ink)}
+.hyp-table .meta{display:flex;gap:8px;align-items:center;margin-top:8px}
+.tag{display:inline-block;font-size:11px;line-height:1;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:5px 7px;border-radius:4px}
+.tag.reported{background:#e9ede4;color:#3F5F33}.tag.inferred{background:#efebe5;color:var(--muted)}.tag.provisional{border:1px dashed #9a958e;color:var(--muted);padding:4px 6px}
+.hyp-table tbody tr:last-child th{border-bottom:0}.tag{vertical-align:2px;margin-left:4px}.hyp-table .tag{margin-left:0}.tag-src{font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:500;margin-left:6px;white-space:nowrap;margin-right:4px}.article-body h2{text-wrap:balance}.article-body h3{font-size:1.35rem;line-height:1.3;margin:2.2em 0 .5em}.figure-wide{margin-top:28px!important}.hyp-table .src{font-size:12px;letter-spacing:.06em;color:var(--muted);font-weight:500}
+.hyp-table tr.falsify th,.hyp-table tr.falsify td{background:rgba(163,71,42,.055)}.hyp-table tr.falsify th{color:#A3472A;box-shadow:inset 3px 0 0 #A3472A}
+.figure-wide{width:min(1060px,calc(100vw - 56px));margin:48px 0 48px 50%;transform:translateX(-50%)}
+.figure-wide img{border-radius:var(--radius)}.figure-wide figcaption{max-width:760px;margin:14px auto 0}
+@media(max-width:720px){.hyp-table{min-width:0}.hyp-table,.hyp-table tbody,.hyp-table tr,.hyp-table th,.hyp-table td{display:block;width:auto!important}
+.hyp-table th[scope=row]{padding:16px 16px 2px;border:0}.hyp-table td{padding:2px 16px 16px}
+.table-wrap:has(.hyp-table){margin-right:0;border-right:1px solid var(--line);border-radius:var(--radius-sm)}
+.figure-wide{width:100vw}.figure-wide img{border-radius:0}.figure-wide figcaption{padding:0 20px}}
+.eco-table tr.first-user th,.eco-table tr.first-user td:not(.risk){background:#f4f6f1}.eco-table .role-note{display:block;margin-top:4px;font-family:Inter,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#3F5F33}.table-wrap:has(.eco-table),.table-wrap:has(.hyp-table){overflow-y:hidden;scrollbar-gutter:auto}.trust{margin:0 0 28px}.trust>p:first-child{margin-bottom:0}.for-product{margin:10px 0 0!important;padding:10px 16px 12px;border-left:2px solid #3F5F33;background:#f4f6f1;border-radius:0 var(--radius-sm) var(--radius-sm) 0}.for-product .fp-label{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#3F5F33;margin-bottom:4px}
+/* Case study: no eyebrows, sentence-case labels (style rule, Dec 10) */
+.cs-head h1{margin-top:0}
+.cs-head .meta-grid{margin-top:32px}
+.cs-head .meta-card strong{display:block;font-family:Outfit,sans-serif;font-weight:500;font-size:15px;color:var(--ink);margin-bottom:4px;text-transform:none;letter-spacing:0}
+.cs-head .meta-card span{color:var(--muted);font-size:15px;line-height:1.45}
+.callout p:first-child{margin-top:0}
+.tag{text-transform:none;letter-spacing:.01em;font-size:12.5px;font-weight:600}
+.eco-table .role-note{text-transform:none;letter-spacing:0;font-size:13px;font-weight:600}
+.eco-table td[data-label]::before{text-transform:none;letter-spacing:0;font-size:13px;font-weight:600}
+.for-product strong{color:#3F5F33}
+.differently li{margin-bottom:10px}
+@media(max-width:720px){.cs-head .meta-grid{grid-template-columns:1fr 1fr;gap:10px}.cs-head .meta-card{padding:14px}.cs-head .meta-card strong,.cs-head .meta-card span{font-size:14px}}
+</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script defer src="https://cloud.umami.is/script.js" data-website-id="3f5fb6a9-eeeb-416c-8d32-36d7e9ff4a43"></script></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header><nav class="nav" aria-label="Main navigation"><a class="brand-lockup" href="/index.html" aria-label="Abby Buchanan home"><img class="logo-image" src="/assets/images/logo-dark.png" alt=""><span class="brand-name">Abby Buchanan</span></a><div class="nav-links"><a href="/work/scaffold.html" aria-current="page">Work</a><a href="/research/index.html">Research</a><a href="/about.html">About</a><a href="/resume.html">Resume</a></div></nav></header><main id="main-content"><article class="article"><header class="cs-head"><a class="back-link" href="/index.html">← Portfolio home</a><h1>The Human Ecosystem of Implementation</h1><p class="dek">Who carries an ecological design from site data to year three</p>
+<div class="meta-grid"><div class="card meta-card"><strong>Role</strong><span>Recruiting, research, synthesis, writing, and figures</span></div><div class="card meta-card"><strong>Timeline</strong><span>9 days · November 2026</span></div><div class="card meta-card"><strong>Research</strong><span>6 practitioners · written responses</span></div><div class="card meta-card"><strong>Type</strong><span>Self-initiated field research</span></div></div></header><div class="article-body">
+
+<div class="callout"><p><strong>The short answer.</strong> Software can now generate site designs that meet ecological goals, like carbon, water, and biodiversity. But a validated design isn’t a built site. The first user of a tool like this is likely the person who carries a design from the owner’s goals to everyone who must approve, price, build, and care for it: often a project or site development manager. The people I heard from described a second journey after the design is validated, often slower and less predictable, through review, bidding, building, and the first years in the ground, where a design gets built or quietly stalls. Most of the problems shared a pattern: information arrived too late to shape the design.</p><p><strong>The implementation is the design objective.</strong> A validated design is a milestone; the goal is a site that gets built, gets established, thrives, and invites future investment. <strong>Ecological design tools design for every species on a site; the same thinking can design for the human ecosystem that builds it.</strong></p></div>
+
+<h2>Approach</h2>
+<p>In nine days, I went from an empty list to six written responses. Most came through personal introductions from people who vouched for the work, which is how a small study reaches busy practitioners quickly.</p>
+<p>The six participants were a civil and structural engineer, a telecom site development director, a land use planning manager, a senior policy analyst at the Oregon Department of Energy (answering as a former state environmental regulator), a former engineering manager at a government contractor, and the founder of a habitat restoration firm, across the Pacific Northwest, Midwest, and Southeast. Two plan and build telecom sites, and two work in ecological fields.</p>
+<p>Each answered three to five questions written for their role, by email or message, so they could reply on their own time. I logged every response in the participant’s own words, then grouped what I heard by where it happens in a project. Each claim below is labeled by its evidence: <span class="tag reported">Reported</span> means a participant described it, <span class="tag inferred">Inferred</span> means it’s my reading across responses, and <span class="tag provisional">Provisional</span> marks an idea to test.</p>
+<p>Participants are identified by role and code (P1 to P6), and their views are paraphrased. The senior policy analyst approved being described by her title.</p>
+
+<h2>Where projects bog down</h2>
+<p>Six steps from finding a site to its first years in the ground. Numbered points are where participants said the work stalls.</p>
+<figure class="figure-wide"><a href="/assets/images/case-studies/human-ecosystem-fig01.jpg"><img src="/assets/images/case-studies/human-ecosystem-fig01.jpg" alt="Fig. 01. A six-step project lifecycle: find the site, secure the land, assess and design, review and approve, bid and build, after it’s built. A marker shows where most design tools stop, at the validated design. Five numbered points where work stalls: 1, early site data can be coarse or wrong (P1, P2, P5); 2, environmental review arrives after the design is drafted (P1, P4); 3, zoning and environmental snags stretch timelines from 3 to 12 months or move the site (P1); 4, weed pressure and plant losses in years 1 to 3, traced back to the site’s original condition (P6); 5, benefits often assumed and monitoring rarely funded, so success is judged by what can be seen (P4, P6). Three ideas worth testing: A, ecological input at the site walk; B, feeding field findings back into early estimates; C, monitoring set up before construction." width="928" height="934"></a><figcaption>Fig. 01. Four of the five points where the work stalls come after the design is validated.</figcaption></figure>
+<p>A follow-up from P4, the senior policy analyst, sharpened finding 2. Teams reliably design around what the rules name, like wetlands, but not what they don’t: a 250-year-old oak, a sunny slope by a pond where turtles nest, the untidy shrubs at the water’s edge that shelter tree frogs. Ecological and traditional knowledge usually arrive after the design is finished and paid for, when the cost and ramifications of a change can be more than the project can absorb. Her wish: a way to see a site through an ecologist’s eyes before design begins. A model can map species, but cultural resources and traditional knowledge come from people.</p>
+
+<h2>First-user hypothesis</h2>
+<div class="table-wrap"><table class="hyp-table"><tbody>
+<tr><th scope="row">Who</th><td>A project or site development manager working for an owner or developer on raw land.<span class="meta"><span class="tag inferred">Inferred</span><span class="src">P1 · P2</span></span></td></tr>
+<tr><th scope="row">The moment they open the tool</th><td>Land is secured and the site needs a plan before engineering, zoning, and environmental review begin.<span class="meta"><span class="tag provisional">Provisional</span></span></td></tr>
+<tr><th scope="row">The job they’re doing</th><td>Get to a plan that is buildable, approvable, and on budget, with no surprises late in the project.<span class="meta"><span class="tag inferred">Inferred</span><span class="src">P1 · P2 · P5</span></span></td></tr>
+<tr><th scope="row">What they hand on, and to whom</th><td>A plan the engineer will stamp, reviewers will approve, contractors can price, and the financier will fund.<span class="meta"><span class="tag reported">Reported</span><span class="src">P1 · P2</span></span></td></tr>
+<tr><th scope="row">Evidence</th><td>The project manager makes the call and escalates when needed; the financier has final say; sites that hit too many snags are moved or cancelled.<span class="meta"><span class="tag reported">Reported</span><span class="src">P1 · P2</span></span></td></tr>
+<tr class="falsify"><th scope="row">What would prove me wrong</th><td>If clients hand the brief straight to their landscape architect or engineer and never open the tool themselves.</td></tr>
+</tbody></table></div>
+
+<h2>Three trust moments</h2>
+<p>A trust moment is where someone must accept a number or a design they cannot check. In each, trust came through people and track record, not the number itself. Each ends with what it could mean for the product.</p>
+<div class="trust"><p><strong>1. The engineer’s stamp.</strong> The engineer of record can’t check whether a tool used the original field data correctly. What would earn trust: keeping control of the design, with two or three standard layouts and automatic grading offered as starting points, not answers. <span class="tag reported">Reported</span><span class="tag-src">P1</span></p><p class="for-product"><strong>Design implication:</strong> Show where every input came from, and offer two or three runs side by side, with their trade-offs, rather than one finished design. <span class="tag provisional">Provisional</span></p></div>
+<div class="trust"><p><strong>2. The cost no one can verify.</strong> The engineer and the site development director can’t check the construction cost a contractor supplies. Trust comes from experience, and from a contractor proven over time who explains a solution until the listener feels nearly as knowledgeable. <span class="tag reported">Reported</span><span class="tag-src">P1 · P2</span></p><p class="for-product"><strong>Design implication:</strong> Let each number explain itself: its provenance, its calibrated range, and what would change it. <span class="tag provisional">Provisional</span></p></div>
+<div class="trust"><p><strong>3. The person who takes the blame.</strong> The site development director wants to keep control of most decisions, because they, not the software, answer for errors, and real projects carry variables a model assumes away. <span class="tag reported">Reported</span><span class="tag-src">P2</span></p><p class="for-product"><strong>Design implication:</strong> Design for defensibility: let the person signing lock the constraints they answer for, and keep each recommendation’s validity range in view. <span class="tag provisional">Provisional</span></p></div>
+
+<h2>The human ecosystem</h2>
+<p>Ecological design tools write a program for what each species needs from a site. This is the matching list for the human ecosystem a design passes through: each role’s needs, starting from what a good day looks like for it.</p>
+<div class="table-wrap"><table class="eco-table"><colgroup><col class="c-role"><col class="c-when"><col class="c-good"><col class="c-risk"></colgroup><thead><tr><th scope="col">Role</th><th scope="col">When they enter</th><th scope="col" class="good">Their good day</th><th scope="col" class="risk">What threatens it</th></tr></thead><tbody>
+<tr class="first-user"><th scope="row">Project or site development manager<span class="role-note">Likely first user</span></th><td class="when" data-label="When they enter">From land secured to handoff</td><td data-label="Their good day">A plan everyone downstream can approve, price, and build</td><td class="risk" data-label="What threatens it">Every late surprise lands on their desk<span class="src">P1 · P2</span></td></tr>
+<tr><th scope="row">Owner or financier</th><td class="when" data-label="When they enter">The start, and every escalation</td><td data-label="Their good day">On schedule, on budget, no surprises</td><td class="risk" data-label="What threatens it">Too many snags and the site is moved or cancelled<span class="src">P1</span></td></tr>
+<tr><th scope="row">Engineer of record</th><td class="when" data-label="When they enter">The site walk</td><td data-label="Their good day">A design they control and can stamp</td><td class="risk" data-label="What threatens it">Inputs they can’t verify<span class="src">P1</span></td></tr>
+<tr><th scope="row">Environmental reviewer</th><td class="when" data-label="When they enter">After the design is drafted</td><td data-label="Their good day">Most benefit to nature, least harm to ecological function and cultural resources<span class="src">P4</span></td><td class="risk" data-label="What threatens it">Arrives too late to shape it<span class="src">P1 · P4</span></td></tr>
+<tr><th scope="row">General contractor</th><td class="when" data-label="When they enter">The bid</td><td data-label="Their good day">A buildable design, priced on accurate site data</td><td class="risk" data-label="What threatens it">Field conditions that contradict early data<span class="src">P5</span></td></tr>
+<tr><th scope="row">Long-term steward</th><td class="when" data-label="When they enter">Years 1 to 3</td><td data-label="Their good day">A site that establishes and can show it’s working</td><td class="risk" data-label="What threatens it">Monitoring is rarely funded<span class="src">P4 · P6</span></td></tr>
+<tr class="species"><th scope="row">The site’s ecosystem and species</th><td class="species-note" colspan="3">Designed for by the tool, from the start</td></tr>
+</tbody></table></div>
+
+<h3>Tensions and allies</h3>
+<p>This is a first sketch of the people’s steps and the handoffs between them. No role here is wrong for needing what it needs; each is doing its job. The design question is how every role gets fed without feeding on another: one role’s good day shouldn’t come at the cost of another’s.</p>
+<figure class="figure-wide"><a href="/assets/images/case-studies/human-ecosystem-fig02.jpg"><img src="/assets/images/case-studies/human-ecosystem-fig02.jpg" alt="Fig. 02. Tensions and allies among the roles a design passes through. Most arrows end at the project or site development manager, the likely first user, where every late surprise lands (P1, P2): zoning snags stretch 3 months to 12 (P1); environmental review arrives after the design is drafted (P1, P4); contractors build trust through explanation (P2). The manager works with the owner or financier, who holds the budget and the final say (P1, P2). Other links: a wrong soil report leads to a $5M+ underbid for the general contractor (P5); specialists give the engineer field data (P1, P2); reviewers protect ecological function (P4); the restoration crew plants and tends the site (P6) and faces weed pressure (P6); monitoring is rarely funded for long-term stewards (P4, P6). Worth testing: measured results as proof for the next investor." width="928" height="888" loading="lazy"></a><figcaption>Fig. 02. Most tensions land on the project manager, the likely first user. The owner holds the budget and the final say.</figcaption></figure>
+
+<h2>What I’d test next</h2>
+<ol>
+<li>Bringing reviewers and local ecological knowledge in at the site walk, alongside the model, means fewer sites are moved or cancelled. <span class="tag provisional">Provisional</span></li>
+<li>Feeding what crews find on the ground back into the model, so it stays in step with the real site, narrows the gap between bid and final cost. <span class="tag provisional">Provisional</span></li>
+<li>Monitoring planned before construction is cheaper, and more likely to be funded, than monitoring added later, and it gives the model field data to validate its predictions. <span class="tag provisional">Provisional</span></li>
+</ol>
+
+<h2>What this does and doesn’t establish</h2>
+<p>Six responses show what happens, not how often. Two participants work in ecological fields, and most work on smaller sites than a large developer’s, where review more often means planning commissions, state agencies, and utilities. The first-user hypothesis is inferred from how people described their decisions; it hasn’t been tested with anyone using a design tool.</p>
+
+<h2>What I’d do differently</h2>
+<ul class="differently">
+<li><strong>Add live follow-up calls.</strong> Written answers were fast to gather and easy for busy people to give, but they left no room to ask why.</li>
+<li><strong>Hear from more environmental reviewers.</strong> They shape finding 2, and only one took part.</li>
+<li><strong>Test the first-user hypothesis with people who use a design tool,</strong> not only people who work around one.</li>
+</ul>
+
+<h2>Where this could grow</h2>
+<p>Two questions I’d love to research next: whether designing for implementation makes sites faster to approve and closer to the budget the plan predicted, a goal worth measuring; and how sites designed this way affect the health of the people who live and gather around them. Studies link greener surroundings to lower stress hormones and blood pressure (<a href="https://doi.org/10.1016/j.envres.2018.06.030" target="_blank" rel="noreferrer">Twohig-Bennett and Jones, 2018</a>), and greener shared spaces to more use and stronger ties between neighbors (<a href="https://doi.org/10.1023/A:1022294028903" target="_blank" rel="noreferrer">Kuo et al., 1998</a>). Sites designed this way could help show how much, and for whom.</p>
+
+<h2>Related writing</h2>
+<p>This study applies the argument of <a href="/research/memos/invisible-tax.html">The Invisible Tax</a>: the effort people spend translating what they want into the language a system can process. For a design tool, that’s the step from a client’s plain-language brief to goals and constraints the engine can use.</p>
+<p>Fig. 02 borrows its frame from two working memos: <a href="/research/memos/two-kinds-of-growth.html#four-functions">Two Kinds of Growth</a>, on systems that grow by feeding each other rather than feeding on each other, and <a href="/research/memos/protection-and-repair.html">Protection and Repair</a>, on why harm so often comes from misplacement, not malice.</p>
+
+<div class="memo-nav"><a href="/index.html">← Portfolio home</a><a href="mailto:buchanan.abby@gmail.com">Get in touch →</a></div></div></article></main><footer class="footer"><p>© Abby Buchanan</p><div class="footer-links"><a href="/research/index.html">Research</a><a href="https://www.linkedin.com/in/abbybuchanan/" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:buchanan.abby@gmail.com">buchanan.abby@gmail.com</a></div></footer></body></html>
