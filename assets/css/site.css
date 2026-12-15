@@ -211,3 +211,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .callout.neutral::after{border:1px solid var(--line)}
 .feature-note{padding:28px 30px;max-width:none}
 .feature-note h3{margin-top:0}
+
+/* Memos as an editorial list (distinct from case study cards) */
+.memo-list{gap:40px 32px}
+.memo-item{position:relative;display:block;text-decoration:none;color:inherit;padding-top:20px;border-top:1px solid var(--line)}
+.memo-item::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+.memo-item:hover::before,.memo-item:focus-visible::before{transform:scaleX(1)}
+.memo-item .meta{font-size:13px;color:var(--muted);margin-bottom:10px}
+.memo-item h3{font-family:Outfit,sans-serif;font-size:1.4rem;font-weight:500;line-height:1.2;margin:0 0 8px}
+.memo-item p{margin:0;font-size:15px;color:var(--muted);line-height:1.55}
+.memo-item:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:rgba(22,22,22,.35)}
+@media(prefers-reduced-motion:reduce){.memo-item::before{transition:none}}
