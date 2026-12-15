@@ -205,3 +205,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .callout::before,.artifact-implication::before,.for-product::before,.brief-update .update-entry::before{display:none}
   .callout::after,.artifact-implication::after,.for-product::after,.brief-update .update-entry::after{border:1px solid CanvasText}
 }
+
+/* Neutral layered note (homepage band, Working model, Current focus) */
+.callout.neutral{--layer-face:rgba(255,253,249,.72);--layer-back:#e7e2da}
+.callout.neutral::after{border:1px solid var(--line)}
+.feature-note{padding:28px 30px;max-width:none}
+.feature-note h3{margin-top:0}
