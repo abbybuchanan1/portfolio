@@ -182,3 +182,26 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .card-accent{background:var(--green-soft);border-color:transparent}
 
 .resume-list{margin:0;padding-left:1.15em}.resume-list li{margin-bottom:10px;line-height:1.55}.resume-list li:last-child{margin-bottom:0}.card h3 a{text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}.card h3 a:hover{border-bottom-color:currentColor}
+
+/* Dec 2026: layered cards — offset backing rectangle replaces left rule; top card is sheer */
+.callout,.artifact-implication,.for-product,.brief-update .update-entry{
+  --layer-face:rgba(232,235,227,.74);--layer-back:#d3d9cb;
+  position:relative;isolation:isolate;background:transparent;border-left:0;border-radius:var(--radius-sm)}
+.callout.purple{--layer-face:rgba(239,231,216,.74);--layer-back:#e0d3bb}
+.callout::before,.artifact-implication::before,.for-product::before,.brief-update .update-entry::before{
+  content:"";position:absolute;z-index:-2;top:10px;left:10px;right:-12px;bottom:-12px;
+  background:var(--layer-back);border-radius:var(--radius-sm)}
+.callout::after,.artifact-implication::after,.for-product::after,.brief-update .update-entry::after{
+  content:"";position:absolute;z-index:-1;inset:0;background:var(--layer-face);border-radius:inherit;
+  border:1px solid rgba(255,255,255,.6)}
+.callout,.artifact-implication{margin-right:12px}
+.article-body > .callout{margin-bottom:40px}
+@media(max-width:720px){
+  .callout::before,.artifact-implication::before,.for-product::before,.brief-update .update-entry::before{top:8px;left:8px;right:-8px;bottom:-8px}
+  .callout,.artifact-implication{margin-right:8px}
+  .article-body > .callout{margin-bottom:32px}
+}
+@media(forced-colors:active){
+  .callout::before,.artifact-implication::before,.for-product::before,.brief-update .update-entry::before{display:none}
+  .callout::after,.artifact-implication::after,.for-product::after,.brief-update .update-entry::after{border:1px solid CanvasText}
+}
